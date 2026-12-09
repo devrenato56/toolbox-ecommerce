@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1700 1300" width="1700" height="1300" font-family="Arial, Helvetica, sans-serif">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#b03a3a"/></marker></defs>
+<rect width="1700" height="1300" fill="#ffffff"/>
+<rect x="250" y="60" width="1210" height="1210" rx="8" fill="#fff" stroke="#666" stroke-width="1.4"/><text x="855.0" y="86" font-size="15" font-weight="bold" fill="#222" text-anchor="middle">Sistema: tienda en línea de Toolbox</text>
+<path d="M165,210 Q275,210 352,192" fill="none" stroke="#b03a3a" stroke-width="1.5" marker-end="url(#ar)"/>
+<path d="M352,148 Q275,130 165,164" fill="none" stroke="#b03a3a" stroke-width="1.5" marker-end="url(#ar)"/>
+<line x1="785" y1="170" x2="562" y2="170" stroke="#b03a3a" stroke-width="1.5" marker-end="url(#ar)"/>
+<path d="M165,485 Q275,485 355,464" fill="none" stroke="#b03a3a" stroke-width="1.5" marker-end="url(#ar)"/>
+<path d="M355,416 Q275,395 165,395" fill="none" stroke="#b03a3a" stroke-width="1.5" marker-end="url(#ar)"/>
+<line x1="810" y1="203" x2="509" y2="401" stroke="#b03a3a" stroke-width="1.5" marker-end="url(#ar)"/>
+<line x1="513" y1="478" x2="806" y2="657" stroke="#b03a3a" stroke-width="1.5" marker-end="url(#ar)"/>
+<path d="M466,744 Q510,615 466,486" fill="none" stroke="#b03a3a" stroke-width="1.5" marker-end="url(#ar)"/>
+<path d="M434,486 Q390,615 434,744" fill="none" stroke="#b03a3a" stroke-width="1.5" marker-end="url(#ar)"/>
+<line x1="556" y1="455" x2="754" y2="485" stroke="#b03a3a" stroke-width="1.5" marker-end="url(#ar)"/>
+<path d="M964,517 Q1230,560 1525,456" fill="none" stroke="#b03a3a" stroke-width="1.5" marker-end="url(#ar)"/>
+<path d="M1525,440 Q1230,440 964,483" fill="none" stroke="#b03a3a" stroke-width="1.5" marker-end="url(#ar)"/>
+<path d="M752,511 Q480,540 165,540" fill="none" stroke="#b03a3a" stroke-width="1.5" marker-end="url(#ar)"/>
+<line x1="860" y1="546" x2="860" y2="657" stroke="#b03a3a" stroke-width="1.5" marker-end="url(#ar)"/>
+<line x1="860" y1="454" x2="860" y2="203" stroke="#b03a3a" stroke-width="1.5" marker-end="url(#ar)"/>
+<line x1="906" y1="542" x2="1567" y2="1140" stroke="#b03a3a" stroke-width="1.5" marker-end="url(#ar)"/>
+<path d="M165,835 Q275,835 355,814" fill="none" stroke="#b03a3a" stroke-width="1.5" marker-end="url(#ar)"/>
+<path d="M355,766 Q275,745 165,745" fill="none" stroke="#b03a3a" stroke-width="1.5" marker-end="url(#ar)"/>
+<line x1="785" y1="708" x2="546" y2="767" stroke="#b03a3a" stroke-width="1.5" marker-end="url(#ar)"/>
+<path d="M518,827 Q642,893 785,898" fill="none" stroke="#b03a3a" stroke-width="1.5" marker-end="url(#ar)"/>
+<path d="M799,867 Q668,797 562,793" fill="none" stroke="#b03a3a" stroke-width="1.5" marker-end="url(#ar)"/>
+<path d="M165,1090 Q275,1090 352,1072" fill="none" stroke="#b03a3a" stroke-width="1.5" marker-end="url(#ar)"/>
+<path d="M352,1028 Q275,1010 165,1010" fill="none" stroke="#b03a3a" stroke-width="1.5" marker-end="url(#ar)"/>
+<line x1="551" y1="1070" x2="785" y2="1115" stroke="#b03a3a" stroke-width="1.5" marker-end="url(#ar)"/>
+<line x1="559" y1="1061" x2="1525" y2="1162" stroke="#b03a3a" stroke-width="1.5" marker-end="url(#ar)"/>
+<path d="M1525,584 Q1425,100 1330,138" fill="none" stroke="#b03a3a" stroke-width="1.5" marker-end="url(#ar)"/>
+<path d="M1330,202 Q1425,240 1525,584" fill="none" stroke="#b03a3a" stroke-width="1.5" marker-end="url(#ar)"/>
+<line x1="1138" y1="170" x2="935" y2="170" stroke="#b03a3a" stroke-width="1.5" marker-end="url(#ar)"/>
+<line x1="1207" y1="213" x2="1113" y2="307" stroke="#b03a3a" stroke-width="1.5" marker-end="url(#ar)"/>
+<path d="M1525,600 Q1425,600 1348,618" fill="none" stroke="#b03a3a" stroke-width="1.5" marker-end="url(#ar)"/>
+<path d="M1348,662 Q1425,680 1525,680" fill="none" stroke="#b03a3a" stroke-width="1.5" marker-end="url(#ar)"/>
+<path d="M935,694 Q1059,700 1161,668" fill="none" stroke="#b03a3a" stroke-width="1.5" marker-end="url(#ar)"/>
+<path d="M1139,635 Q1051,630 935,666" fill="none" stroke="#b03a3a" stroke-width="1.5" marker-end="url(#ar)"/>
+<line x1="886" y1="1097" x2="1215" y2="684" stroke="#b03a3a" stroke-width="1.5" marker-end="url(#ar)"/>
+<line x1="1225" y1="595" x2="1099" y2="373" stroke="#b03a3a" stroke-width="1.5" marker-end="url(#ar)"/>
+<line x1="1279" y1="684" x2="1580" y2="1140" stroke="#b03a3a" stroke-width="1.5" marker-end="url(#ar)"/>
+<line x1="1525" y1="960" x2="1362" y2="960" stroke="#b03a3a" stroke-width="1.5" marker-end="url(#ar)"/>
+<line x1="935" y1="912" x2="1145" y2="944" stroke="#b03a3a" stroke-width="1.5" marker-end="url(#ar)"/>
+<line x1="1313" y1="998" x2="1550" y2="1140" stroke="#b03a3a" stroke-width="1.5" marker-end="url(#ar)"/>
+<rect x="35.0" y="140.0" width="130" height="1000" rx="6" fill="#ececec" stroke="#555" stroke-width="1.4"/>
+<text x="100" y="170.0" font-size="14" fill="#222" text-anchor="middle">Cliente</text>
+<rect x="1525.0" y="280.0" width="150" height="200" rx="6" fill="#ececec" stroke="#555" stroke-width="1.4"/>
+<text x="1600" y="310.0" font-size="14" fill="#222" text-anchor="middle">Nagi Payments</text>
+<rect x="1525.0" y="560.0" width="150" height="480" rx="6" fill="#ececec" stroke="#555" stroke-width="1.4"/>
+<text x="1600" y="590.0" font-size="14" fill="#222" text-anchor="middle">Equipo Toolbox</text>
+<rect x="1525.0" y="1140.0" width="150" height="60" rx="6" fill="#ececec" stroke="#555" stroke-width="1.4"/>
+<text x="1600" y="1167" font-size="14" fill="#222" text-anchor="middle">Servicio de</text>
+<text x="1600" y="1183" font-size="14" fill="#222" text-anchor="middle">correo</text>
+<ellipse cx="450" cy="170" rx="112" ry="46" fill="#ececec" stroke="#555" stroke-width="1.4"/>
+<text x="450" y="159" font-size="14" fill="#222" text-anchor="middle">2.0 Mostrar</text>
+<text x="450" y="175" font-size="14" fill="#222" text-anchor="middle">catálogo y</text>
+<text x="450" y="191" font-size="14" fill="#222" text-anchor="middle">páginas</text>
+<ellipse cx="450" cy="440" rx="112" ry="46" fill="#ececec" stroke="#555" stroke-width="1.4"/>
+<text x="450" y="437" font-size="14" fill="#222" text-anchor="middle">3.0 Armar carro y</text>
+<text x="450" y="453" font-size="14" fill="#222" text-anchor="middle">registrar pedido</text>
+<ellipse cx="450" cy="790" rx="112" ry="46" fill="#ececec" stroke="#555" stroke-width="1.4"/>
+<text x="450" y="779" font-size="14" fill="#222" text-anchor="middle">5.0 Gestionar</text>
+<text x="450" y="795" font-size="14" fill="#222" text-anchor="middle">cuenta y</text>
+<text x="450" y="811" font-size="14" fill="#222" text-anchor="middle">suscripciones</text>
+<ellipse cx="450" cy="1050" rx="112" ry="46" fill="#ececec" stroke="#555" stroke-width="1.4"/>
+<text x="450" y="1039" font-size="14" fill="#222" text-anchor="middle">6.0 Registrar</text>
+<text x="450" y="1055" font-size="14" fill="#222" text-anchor="middle">reclamos y</text>
+<text x="450" y="1071" font-size="14" fill="#222" text-anchor="middle">solicitudes</text>
+<ellipse cx="860" cy="500" rx="112" ry="46" fill="#ececec" stroke="#555" stroke-width="1.4"/>
+<text x="860" y="505" font-size="14" fill="#222" text-anchor="middle">4.0 Procesar pago</text>
+<ellipse cx="1250" cy="170" rx="112" ry="46" fill="#ececec" stroke="#555" stroke-width="1.4"/>
+<text x="1250" y="167" font-size="14" fill="#222" text-anchor="middle">1.0 Administrar</text>
+<text x="1250" y="183" font-size="14" fill="#222" text-anchor="middle">catálogo</text>
+<ellipse cx="1250" cy="640" rx="112" ry="46" fill="#ececec" stroke="#555" stroke-width="1.4"/>
+<text x="1250" y="629" font-size="14" fill="#222" text-anchor="middle">7.0 Gestionar</text>
+<text x="1250" y="645" font-size="14" fill="#222" text-anchor="middle">pedidos y</text>
+<text x="1250" y="661" font-size="14" fill="#222" text-anchor="middle">solicitudes</text>
+<ellipse cx="1250" cy="960" rx="112" ry="46" fill="#ececec" stroke="#555" stroke-width="1.4"/>
+<text x="1250" y="949" font-size="14" fill="#222" text-anchor="middle">8.0 Enviar</text>
+<text x="1250" y="965" font-size="14" fill="#222" text-anchor="middle">novedades por</text>
+<text x="1250" y="981" font-size="14" fill="#222" text-anchor="middle">correo</text>
+<path d="M785.0,148.0 A75.0,11 0 0 1 935.0,148.0 V192.0 A75.0,11 0 0 1 785.0,192.0 Z" fill="#ececec" stroke="#555" stroke-width="1.4"/>
+<path d="M785.0,148.0 A75.0,11 0 0 0 935.0,148.0" fill="none" stroke="#555" stroke-width="1.2"/>
+<text x="860" y="170" font-size="14" fill="#222" text-anchor="middle">D1 Catálogo y</text>
+<text x="860" y="186" font-size="14" fill="#222" text-anchor="middle">contenido</text>
+<path d="M1005.0,318.0 A75.0,11 0 0 1 1155.0,318.0 V362.0 A75.0,11 0 0 1 1005.0,362.0 Z" fill="#ececec" stroke="#555" stroke-width="1.4"/>
+<path d="M1005.0,318.0 A75.0,11 0 0 0 1155.0,318.0" fill="none" stroke="#555" stroke-width="1.2"/>
+<text x="1080" y="340" font-size="14" fill="#222" text-anchor="middle">D6 Registro de</text>
+<text x="1080" y="356" font-size="14" fill="#222" text-anchor="middle">cambios</text>
+<path d="M785.0,668.0 A75.0,11 0 0 1 935.0,668.0 V712.0 A75.0,11 0 0 1 785.0,712.0 Z" fill="#ececec" stroke="#555" stroke-width="1.4"/>
+<path d="M785.0,668.0 A75.0,11 0 0 0 935.0,668.0" fill="none" stroke="#555" stroke-width="1.2"/>
+<text x="860" y="698" font-size="14" fill="#222" text-anchor="middle">D2 Pedidos</text>
+<path d="M785.0,878.0 A75.0,11 0 0 1 935.0,878.0 V922.0 A75.0,11 0 0 1 785.0,922.0 Z" fill="#ececec" stroke="#555" stroke-width="1.4"/>
+<path d="M785.0,878.0 A75.0,11 0 0 0 935.0,878.0" fill="none" stroke="#555" stroke-width="1.2"/>
+<text x="860" y="900" font-size="14" fill="#222" text-anchor="middle">D3 Clientes y</text>
+<text x="860" y="916" font-size="14" fill="#222" text-anchor="middle">novedades</text>
+<path d="M785.0,1108.0 A75.0,11 0 0 1 935.0,1108.0 V1152.0 A75.0,11 0 0 1 785.0,1152.0 Z" fill="#ececec" stroke="#555" stroke-width="1.4"/>
+<path d="M785.0,1108.0 A75.0,11 0 0 0 935.0,1108.0" fill="none" stroke="#555" stroke-width="1.2"/>
+<text x="860" y="1130" font-size="14" fill="#222" text-anchor="middle">D4 Reclamos y</text>
+<text x="860" y="1146" font-size="14" fill="#222" text-anchor="middle">solicitudes</text>
+<text font-size="13" fill="#333" text-anchor="middle" stroke="#fff" stroke-width="4" paint-order="stroke"><tspan x="267" y="198">Búsqueda y</tspan><tspan x="267" y="213">filtros</tspan></text>
+<text font-size="13" fill="#333" text-anchor="middle" stroke="#fff" stroke-width="4" paint-order="stroke"><tspan x="267" y="128">Catálogo,</tspan><tspan x="267" y="143">fichas y</tspan><tspan x="267" y="158">precios</tspan></text>
+<text font-size="13" fill="#333" text-anchor="middle" stroke="#fff" stroke-width="4" paint-order="stroke"><tspan x="674" y="150">Productos y</tspan><tspan x="674" y="166">contenido</tspan></text>
+<text font-size="13" fill="#333" text-anchor="middle" stroke="#fff" stroke-width="4" paint-order="stroke"><tspan x="268" y="465">Carro, datos del</tspan><tspan x="268" y="480">comprador y</tspan><tspan x="268" y="495">entrega</tspan></text>
+<text font-size="13" fill="#333" text-anchor="middle" stroke="#fff" stroke-width="4" paint-order="stroke"><tspan x="268" y="393">Resumen y fecha</tspan><tspan x="268" y="408">estimada</tspan></text>
+<text font-size="13" fill="#333" text-anchor="middle" stroke="#fff" stroke-width="4" paint-order="stroke"><tspan x="630" y="294">Stock y</tspan><tspan x="630" y="309">precios</tspan></text>
+<text font-size="13" fill="#333" text-anchor="middle" stroke="#fff" stroke-width="4" paint-order="stroke"><tspan x="669" y="584">Pedido</tspan><tspan x="669" y="599">registrado</tspan></text>
+<text font-size="13" fill="#333" text-anchor="middle" stroke="#fff" stroke-width="4" paint-order="stroke"><tspan x="488" y="608">Direcciones</tspan><tspan x="488" y="622">guardadas</tspan></text>
+<text font-size="13" fill="#333" text-anchor="middle" stroke="#fff" stroke-width="4" paint-order="stroke"><tspan x="412" y="608">Dirección y</tspan><tspan x="412" y="622">novedades</tspan></text>
+<text font-size="13" fill="#333" text-anchor="middle" stroke="#fff" stroke-width="4" paint-order="stroke"><tspan x="655" y="450">Pedido a</tspan><tspan x="655" y="466">cobrar</tspan></text>
+<text font-size="13" fill="#333" text-anchor="middle" stroke="#fff" stroke-width="4" paint-order="stroke"><tspan x="1237" y="508">Solicitud de</tspan><tspan x="1237" y="523">cobro y de</tspan><tspan x="1237" y="538">sesión</tspan></text>
+<text font-size="13" fill="#333" text-anchor="middle" stroke="#fff" stroke-width="4" paint-order="stroke"><tspan x="1237" y="443">Notificación</tspan><tspan x="1237" y="458">de pago</tspan></text>
+<text font-size="13" fill="#333" text-anchor="middle" stroke="#fff" stroke-width="4" paint-order="stroke"><tspan x="509" y="525">Pantalla de pago y</tspan><tspan x="509" y="540">estado del pago</tspan></text>
+<text font-size="13" fill="#333" text-anchor="middle" stroke="#fff" stroke-width="4" paint-order="stroke"><tspan x="902" y="594">Pedido</tspan><tspan x="902" y="609">pagado</tspan></text>
+<text font-size="13" fill="#333" text-anchor="middle" stroke="#fff" stroke-width="4" paint-order="stroke"><tspan x="915" y="321">Descuento de</tspan><tspan x="915" y="336">stock</tspan></text>
+<text font-size="13" fill="#333" text-anchor="middle" stroke="#fff" stroke-width="4" paint-order="stroke"><tspan x="1237" y="833">Correo de</tspan><tspan x="1237" y="848">confirmación</tspan></text>
+<text font-size="13" fill="#333" text-anchor="middle" stroke="#fff" stroke-width="4" paint-order="stroke"><tspan x="268" y="822">Registro, sesión y</tspan><tspan x="268" y="837">baja de novedades</tspan></text>
+<text font-size="13" fill="#333" text-anchor="middle" stroke="#fff" stroke-width="4" paint-order="stroke"><tspan x="268" y="743">Sesión, pedidos</tspan><tspan x="268" y="758">y direcciones</tspan></text>
+<text font-size="13" fill="#333" text-anchor="middle" stroke="#fff" stroke-width="4" paint-order="stroke"><tspan x="666" y="730">Pedidos del</tspan><tspan x="666" y="745">cliente</tspan></text>
+<text font-size="13" fill="#333" text-anchor="middle" stroke="#fff" stroke-width="4" paint-order="stroke"><tspan x="647" y="863">Cuenta,</tspan><tspan x="647" y="878">direcciones</tspan><tspan x="647" y="893">y bajas</tspan></text>
+<text font-size="13" fill="#333" text-anchor="middle" stroke="#fff" stroke-width="4" paint-order="stroke"><tspan x="674" y="806">Datos de la</tspan><tspan x="674" y="821">cuenta</tspan></text>
+<text font-size="13" fill="#333" text-anchor="middle" stroke="#fff" stroke-width="4" paint-order="stroke"><tspan x="267" y="1078">Reclamo o</tspan><tspan x="267" y="1093">cotización</tspan></text>
+<text font-size="13" fill="#333" text-anchor="middle" stroke="#fff" stroke-width="4" paint-order="stroke"><tspan x="267" y="1007">Constancia y</tspan><tspan x="267" y="1022">confirmación</tspan></text>
+<text font-size="13" fill="#333" text-anchor="middle" stroke="#fff" stroke-width="4" paint-order="stroke"><tspan x="668" y="1073">Reclamo o</tspan><tspan x="668" y="1088">solicitud</tspan></text>
+<text font-size="13" fill="#333" text-anchor="middle" stroke="#fff" stroke-width="4" paint-order="stroke"><tspan x="1042" y="1092">Constancia de</tspan><tspan x="1042" y="1107">reclamo</tspan></text>
+<text font-size="13" fill="#333" text-anchor="middle" stroke="#fff" stroke-width="4" paint-order="stroke"><tspan x="1426" y="208">Categorías,</tspan><tspan x="1426" y="223">productos,</tspan><tspan x="1426" y="238">precios, stock y</tspan><tspan x="1426" y="253">Excel</tspan></text>
+<text font-size="13" fill="#333" text-anchor="middle" stroke="#fff" stroke-width="4" paint-order="stroke"><tspan x="1426" y="309">Reporte de</tspan><tspan x="1426" y="324">importación</tspan></text>
+<text font-size="13" fill="#333" text-anchor="middle" stroke="#fff" stroke-width="4" paint-order="stroke"><tspan x="1036" y="150">Catálogo</tspan><tspan x="1036" y="166">actualizado</tspan></text>
+<text font-size="13" fill="#333" text-anchor="middle" stroke="#fff" stroke-width="4" paint-order="stroke"><tspan x="1180" y="248">Registro</tspan><tspan x="1180" y="263">de cambios</tspan></text>
+<text font-size="13" fill="#333" text-anchor="middle" stroke="#fff" stroke-width="4" paint-order="stroke"><tspan x="1431" y="597">Cambio de</tspan><tspan x="1431" y="612">estado</tspan></text>
+<text font-size="13" fill="#333" text-anchor="middle" stroke="#fff" stroke-width="4" paint-order="stroke"><tspan x="1431" y="675">Pedidos,</tspan><tspan x="1431" y="690">reclamos y</tspan><tspan x="1431" y="705">cotizaciones</tspan></text>
+<text font-size="13" fill="#333" text-anchor="middle" stroke="#fff" stroke-width="4" paint-order="stroke"><tspan x="1054" y="690">Pedidos</tspan></text>
+<text font-size="13" fill="#333" text-anchor="middle" stroke="#fff" stroke-width="4" paint-order="stroke"><tspan x="1044" y="633">Estado del</tspan><tspan x="1044" y="648">pedido</tspan></text>
+<text font-size="13" fill="#333" text-anchor="middle" stroke="#fff" stroke-width="4" paint-order="stroke"><tspan x="1131" y="853">Reclamos y</tspan><tspan x="1131" y="868">solicitudes</tspan></text>
+<text font-size="13" fill="#333" text-anchor="middle" stroke="#fff" stroke-width="4" paint-order="stroke"><tspan x="1257" y="537">Cambio de</tspan><tspan x="1257" y="552">estado</tspan></text>
+<text font-size="13" fill="#333" text-anchor="middle" stroke="#fff" stroke-width="4" paint-order="stroke"><tspan x="1485" y="905">Aviso de</tspan><tspan x="1485" y="920">recojo listo</tspan></text>
+<text font-size="13" fill="#333" text-anchor="middle" stroke="#fff" stroke-width="4" paint-order="stroke"><tspan x="1444" y="940">Mensaje de</tspan><tspan x="1444" y="956">novedades</tspan></text>
+<text font-size="13" fill="#333" text-anchor="middle" stroke="#fff" stroke-width="4" paint-order="stroke"><tspan x="1020" y="942">Compradores</tspan><tspan x="1020" y="957">suscritos</tspan></text>
+<text font-size="13" fill="#333" text-anchor="middle" stroke="#fff" stroke-width="4" paint-order="stroke"><tspan x="1432" y="1061">Correos de</tspan><tspan x="1432" y="1076">novedades</tspan></text>
+</svg>

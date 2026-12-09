@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1220 560" width="1220" height="560" font-family="Arial, Helvetica, sans-serif">
+<rect width="1220" height="560" fill="#ffffff"/>
+<text x="20" y="26" font-size="12" fill="#52606d" font-weight="bold" text-anchor="start"><tspan x="20" dy="0">ACTIVIDADES DE APOYO</tspan></text>
+<rect x="20" y="38" width="1020" height="56" rx="6" fill="#e3edf7" stroke="#8fb0d1"/>
+<text x="34" y="61" font-size="14" fill="#102a43" font-weight="bold" text-anchor="start"><tspan x="34" dy="0">Infraestructura</tspan></text>
+<text x="34" y="80" font-size="12" fill="#334e68" font-weight="normal" text-anchor="start"><tspan x="34" dy="0">Panel de administración, páginas informativas y legales, libro de reclamaciones, protección de datos</tspan></text>
+<rect x="20" y="102" width="1020" height="56" rx="6" fill="#e3edf7" stroke="#8fb0d1"/>
+<text x="34" y="125" font-size="14" fill="#102a43" font-weight="bold" text-anchor="start"><tspan x="34" dy="0">Recursos humanos</tspan></text>
+<text x="34" y="144" font-size="12" fill="#334e68" font-weight="normal" text-anchor="start"><tspan x="34" dy="0">Equipo de Toolbox con acceso autorizado al panel y registro de sus cambios</tspan></text>
+<rect x="20" y="166" width="1020" height="56" rx="6" fill="#e3edf7" stroke="#8fb0d1"/>
+<text x="34" y="189" font-size="14" fill="#102a43" font-weight="bold" text-anchor="start"><tspan x="34" dy="0">Desarrollo tecnológico</tspan></text>
+<text x="34" y="208" font-size="12" fill="#334e68" font-weight="normal" text-anchor="start"><tspan x="34" dy="0">Tienda web responsiva, panel, integración con la API de Nagi Payments y diseño de marca configurable</tspan></text>
+<rect x="20" y="230" width="1020" height="56" rx="6" fill="#e3edf7" stroke="#8fb0d1"/>
+<text x="34" y="253" font-size="14" fill="#102a43" font-weight="bold" text-anchor="start"><tspan x="34" dy="0">Abastecimiento</tspan></text>
+<text x="34" y="272" font-size="12" fill="#334e68" font-weight="normal" text-anchor="start"><tspan x="34" dy="0">Productos y marcas del catálogo, pasarela de pago, servicio de correo y WhatsApp</tspan></text>
+<text x="20" y="316" font-size="12" fill="#52606d" font-weight="bold" text-anchor="start"><tspan x="20" dy="0">ACTIVIDADES PRIMARIAS</tspan></text>
+<polygon points="20,328 214,328 248,423 214,518 20,518" fill="#fde8cf" stroke="#e0a458" stroke-width="1.5"/>
+<text x="125.0" y="358" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="middle"><tspan x="125.0" dy="0">Logística de</tspan><tspan x="125.0" dy="17">entrada</tspan></text>
+<text x="125.0" y="392" font-size="12" fill="#3e4c59" font-weight="normal" text-anchor="middle"><tspan x="125.0" dy="0">Recepción de</tspan><tspan x="125.0" dy="15">mercadería</tspan></text>
+<text x="125.0" y="431" font-size="12" fill="#3e4c59" font-weight="normal" text-anchor="middle"><tspan x="125.0" dy="0">Registro de</tspan><tspan x="125.0" dy="15">productos, precios y</tspan><tspan x="125.0" dy="15">stock</tspan></text>
+<text x="125.0" y="485" font-size="12" fill="#3e4c59" font-weight="normal" text-anchor="middle"><tspan x="125.0" dy="0">Carga masiva por</tspan><tspan x="125.0" dy="15">Excel</tspan></text>
+<polygon points="218,328 412,328 446,423 412,518 218,518 252,423" fill="#fbd5d0" stroke="#d9776b" stroke-width="1.5"/>
+<text x="336.0" y="358" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="middle"><tspan x="336.0" dy="0">Operaciones</tspan></text>
+<text x="336.0" y="392" font-size="12" fill="#3e4c59" font-weight="normal" text-anchor="middle"><tspan x="336.0" dy="0">Publicación del</tspan><tspan x="336.0" dy="15">catálogo</tspan></text>
+<text x="336.0" y="431" font-size="12" fill="#3e4c59" font-weight="normal" text-anchor="middle"><tspan x="336.0" dy="0">Carro, pedido y cobro</tspan><tspan x="336.0" dy="15">con Nagi Payments</tspan></text>
+<text x="336.0" y="470" font-size="12" fill="#3e4c59" font-weight="normal" text-anchor="middle"><tspan x="336.0" dy="0">Preparación del</tspan><tspan x="336.0" dy="15">pedido</tspan></text>
+<polygon points="416,328 610,328 644,423 610,518 416,518 450,423" fill="#e6e0f5" stroke="#9b8bd0" stroke-width="1.5"/>
+<text x="534.0" y="358" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="middle"><tspan x="534.0" dy="0">Logística de</tspan><tspan x="534.0" dy="17">salida</tspan></text>
+<text x="534.0" y="392" font-size="12" fill="#3e4c59" font-weight="normal" text-anchor="middle"><tspan x="534.0" dy="0">Envío a domicilio en</tspan><tspan x="534.0" dy="15">Lima</tspan></text>
+<text x="534.0" y="431" font-size="12" fill="#3e4c59" font-weight="normal" text-anchor="middle"><tspan x="534.0" dy="0">Recojo en el local</tspan></text>
+<text x="534.0" y="455" font-size="12" fill="#3e4c59" font-weight="normal" text-anchor="middle"><tspan x="534.0" dy="0">Estado y aviso del</tspan><tspan x="534.0" dy="15">pedido</tspan></text>
+<polygon points="614,328 808,328 842,423 808,518 614,518 648,423" fill="#d9efdc" stroke="#6fb27a" stroke-width="1.5"/>
+<text x="732.0" y="358" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="middle"><tspan x="732.0" dy="0">Marketing y</tspan><tspan x="732.0" dy="17">ventas</tspan></text>
+<text x="732.0" y="392" font-size="12" fill="#3e4c59" font-weight="normal" text-anchor="middle"><tspan x="732.0" dy="0">Inicio, banners y</tspan><tspan x="732.0" dy="15">promociones</tspan></text>
+<text x="732.0" y="431" font-size="12" fill="#3e4c59" font-weight="normal" text-anchor="middle"><tspan x="732.0" dy="0">Posicionamiento en</tspan><tspan x="732.0" dy="15">buscadores</tspan></text>
+<text x="732.0" y="470" font-size="12" fill="#3e4c59" font-weight="normal" text-anchor="middle"><tspan x="732.0" dy="0">Novedades por correo</tspan><tspan x="732.0" dy="15">y cotizaciones</tspan></text>
+<polygon points="812,328 1006,328 1040,423 1006,518 812,518 846,423" fill="#fff3c4" stroke="#d6b83a" stroke-width="1.5"/>
+<text x="930.0" y="358" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="middle"><tspan x="930.0" dy="0">Servicio</tspan><tspan x="930.0" dy="17">posventa</tspan></text>
+<text x="930.0" y="392" font-size="12" fill="#3e4c59" font-weight="normal" text-anchor="middle"><tspan x="930.0" dy="0">Seguimiento de</tspan><tspan x="930.0" dy="15">pedidos</tspan></text>
+<text x="930.0" y="431" font-size="12" fill="#3e4c59" font-weight="normal" text-anchor="middle"><tspan x="930.0" dy="0">Cambios y</tspan><tspan x="930.0" dy="15">devoluciones</tspan></text>
+<text x="930.0" y="470" font-size="12" fill="#3e4c59" font-weight="normal" text-anchor="middle"><tspan x="930.0" dy="0">Reclamos y consultas</tspan><tspan x="930.0" dy="15">por WhatsApp</tspan></text>
+<polygon points="1048,38 1202,278 1048,518" fill="#d4edda" stroke="#6fb27a" stroke-width="1.5"/>
+<text x="1098" y="283.0" font-size="16" fill="#1f4d2b" font-weight="bold" text-anchor="middle"><tspan x="1098" dy="0">Margen</tspan></text>
+</svg>

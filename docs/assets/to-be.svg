@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1252" height="1692" viewBox="0 0 1252 1692" font-family="Arial, Helvetica, sans-serif" font-size="12">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker></defs>
+<rect x="0" y="0" width="1252" height="1692" fill="#fff"/>
+<rect x="1" y="1" width="1250" height="28" fill="#fff" stroke="#222"/>
+<text x="626.0" y="19.0" text-anchor="middle" font-weight="bold" font-size="14">TO-BE: compra en la tienda en línea de Toolbox</text>
+<rect x="1" y="29" width="190" height="1662" fill="#fff" stroke="#222"/>
+<rect x="1" y="29" width="190" height="24" fill="#fff" stroke="#222"/>
+<text x="96.0" y="46.0" text-anchor="middle" font-weight="bold">Cliente</text>
+<rect x="191" y="29" width="220" height="1662" fill="#fff" stroke="#222"/>
+<rect x="191" y="29" width="220" height="24" fill="#fff" stroke="#222"/>
+<text x="301.0" y="46.0" text-anchor="middle" font-weight="bold">Tienda en línea</text>
+<rect x="411" y="29" width="190" height="1662" fill="#fff" stroke="#222"/>
+<rect x="411" y="29" width="190" height="24" fill="#fff" stroke="#222"/>
+<text x="506.0" y="46.0" text-anchor="middle" font-weight="bold">Nagi Payments</text>
+<rect x="601" y="29" width="460" height="1662" fill="#fff" stroke="#222"/>
+<rect x="601" y="29" width="460" height="24" fill="#fff" stroke="#222"/>
+<text x="831.0" y="46.0" text-anchor="middle" font-weight="bold">Equipo Toolbox</text>
+<rect x="1061" y="29" width="190" height="1662" fill="#fff" stroke="#222"/>
+<rect x="1061" y="29" width="190" height="24" fill="#fff" stroke="#222"/>
+<text x="1156.0" y="46.0" text-anchor="middle" font-weight="bold">Transportista</text>
+<path d="M95.0,134.0 L95.0,166.0" fill="none" stroke="#222" stroke-width="1.2" marker-end="url(#ar)"/>
+<path d="M95.0,218.0 L95.0,246.0" fill="none" stroke="#222" stroke-width="1.2" marker-end="url(#ar)"/>
+<path d="M170.0,272.0 L300.0,272.0 L300.0,316.0" fill="none" stroke="#222" stroke-width="1.2" marker-end="url(#ar)"/>
+<path d="M380.0,352.0 L615.0,352.0" fill="none" stroke="#222" stroke-width="1.2" marker-end="url(#ar)"/>
+<text x="386.0" y="346.0" text-anchor="start" font-size="11" fill="#222">No</text>
+<path d="M690.0,378.0 L690.0,410.0" fill="none" stroke="#222" stroke-width="1.2" marker-end="url(#ar)"/>
+<path d="M220.0,352.0 L95.0,352.0 L95.0,406.0" fill="none" stroke="#222" stroke-width="1.2" marker-end="url(#ar)"/>
+<text x="214.0" y="346.0" text-anchor="end" font-size="11" fill="#222">Sí</text>
+<path d="M95.0,458.0 L95.0,486.0" fill="none" stroke="#222" stroke-width="1.2" marker-end="url(#ar)"/>
+<path d="M170.0,512.0 L300.0,512.0 L300.0,566.0" fill="none" stroke="#222" stroke-width="1.2" marker-end="url(#ar)"/>
+<path d="M300.0,618.0 L300.0,646.0" fill="none" stroke="#222" stroke-width="1.2" marker-end="url(#ar)"/>
+<path d="M375.0,672.0 L505.0,672.0 L505.0,726.0" fill="none" stroke="#222" stroke-width="1.2" marker-end="url(#ar)"/>
+<path d="M430.0,752.0 L300.0,752.0 L300.0,806.0" fill="none" stroke="#222" stroke-width="1.2" marker-end="url(#ar)"/>
+<path d="M225.0,832.0 L95.0,832.0 L95.0,886.0" fill="none" stroke="#222" stroke-width="1.2" marker-end="url(#ar)"/>
+<path d="M170.0,912.0 L505.0,912.0 L505.0,956.0" fill="none" stroke="#222" stroke-width="1.2" marker-end="url(#ar)"/>
+<path d="M425.0,992.0 L375.0,992.0" fill="none" stroke="#222" stroke-width="1.2" marker-end="url(#ar)"/>
+<text x="413.0" y="986.0" text-anchor="start" font-size="11" fill="#222">No</text>
+<path d="M300.0,966.0 L300.0,858.0" fill="none" stroke="#222" stroke-width="1.2" marker-end="url(#ar)"/>
+<path d="M505.0,1028.0 L505.0,1046.0" fill="none" stroke="#222" stroke-width="1.2" marker-end="url(#ar)"/>
+<text x="513.0" y="1041.0" text-anchor="start" font-size="11" fill="#222">Sí</text>
+<path d="M430.0,1072.0 L300.0,1072.0 L300.0,1126.0" fill="none" stroke="#222" stroke-width="1.2" marker-end="url(#ar)"/>
+<path d="M375.0,1152.0 L830.0,1152.0 L830.0,1206.0" fill="none" stroke="#222" stroke-width="1.2" marker-end="url(#ar)"/>
+<path d="M830.0,1258.0 L830.0,1276.0" fill="none" stroke="#222" stroke-width="1.2" marker-end="url(#ar)"/>
+<path d="M750.0,1312.0 L690.0,1312.0 L690.0,1366.0" fill="none" stroke="#222" stroke-width="1.2" marker-end="url(#ar)"/>
+<text x="744.0" y="1306.0" text-anchor="end" font-size="11" fill="#222">Recojo</text>
+<path d="M910.0,1312.0 L970.0,1312.0 L970.0,1366.0" fill="none" stroke="#222" stroke-width="1.2" marker-end="url(#ar)"/>
+<text x="916.0" y="1306.0" text-anchor="start" font-size="11" fill="#222">Envío</text>
+<path d="M615.0,1392.0 L95.0,1392.0 L95.0,1446.0" fill="none" stroke="#222" stroke-width="1.2" marker-end="url(#ar)"/>
+<path d="M1045.0,1392.0 L1155.0,1392.0 L1155.0,1446.0" fill="none" stroke="#222" stroke-width="1.2" marker-end="url(#ar)"/>
+<path d="M170.0,1472.0 L300.0,1472.0 L300.0,1526.0" fill="none" stroke="#222" stroke-width="1.2" marker-end="url(#ar)"/>
+<path d="M1080.0,1472.0 L300.0,1472.0 L300.0,1526.0" fill="none" stroke="#222" stroke-width="1.2" marker-end="url(#ar)"/>
+<path d="M225.0,1552.0 L95.0,1552.0 L95.0,1610.0" fill="none" stroke="#222" stroke-width="1.2" marker-end="url(#ar)"/>
+<ellipse cx="95" cy="112" rx="65.0" ry="22.0" fill="#C3E88D" stroke="#222"/>
+<text x="95" y="116.5" text-anchor="middle">Inicio</text>
+<rect x="20.0" y="166.0" width="150" height="52" rx="3" fill="#A9DFF8" stroke="#222"/>
+<text x="95" y="189.0" text-anchor="middle">Busca o navega por</text>
+<text x="95" y="204.0" text-anchor="middle">categorías</text>
+<rect x="20.0" y="246.0" width="150" height="52" rx="3" fill="#A9DFF8" stroke="#222"/>
+<text x="95" y="269.0" text-anchor="middle">Revisa la ficha del</text>
+<text x="95" y="284.0" text-anchor="middle">producto</text>
+<polygon points="300,316.0 380.0,352 300,388.0 220.0,352" fill="#F5B35C" stroke="#222"/>
+<text x="300" y="356.5" text-anchor="middle">¿Hay stock?</text>
+<rect x="615.0" y="326.0" width="150" height="52" rx="3" fill="#A9DFF8" stroke="#222"/>
+<text x="690" y="349.0" text-anchor="middle">Responde la consulta</text>
+<text x="690" y="364.0" text-anchor="middle">por WhatsApp</text>
+<ellipse cx="690" cy="432" rx="65.0" ry="22.0" fill="#F0907F" stroke="#222"/>
+<text x="690" y="436.5" text-anchor="middle">Consulta atendida</text>
+<rect x="20.0" y="406.0" width="150" height="52" rx="3" fill="#A9DFF8" stroke="#222"/>
+<text x="95" y="429.0" text-anchor="middle">Agrega el producto al</text>
+<text x="95" y="444.0" text-anchor="middle">carro</text>
+<rect x="20.0" y="486.0" width="150" height="52" rx="3" fill="#A9DFF8" stroke="#222"/>
+<text x="95" y="509.0" text-anchor="middle">Ingresa sus datos y</text>
+<text x="95" y="524.0" text-anchor="middle">elige la entrega</text>
+<rect x="225.0" y="566.0" width="150" height="52" rx="3" fill="#A9DFF8" stroke="#222"/>
+<text x="300" y="589.0" text-anchor="middle">Valida el stock y</text>
+<text x="300" y="604.0" text-anchor="middle">registra el pedido</text>
+<rect x="225.0" y="646.0" width="150" height="52" rx="3" fill="#A9DFF8" stroke="#222"/>
+<text x="300" y="676.5" text-anchor="middle">Solicita el cobro</text>
+<rect x="430.0" y="726.0" width="150" height="52" rx="3" fill="#A9DFF8" stroke="#222"/>
+<text x="505" y="741.5" text-anchor="middle">Registra el cobro y</text>
+<text x="505" y="756.5" text-anchor="middle">crea la sesión de</text>
+<text x="505" y="771.5" text-anchor="middle">pago</text>
+<rect x="225.0" y="806.0" width="150" height="52" rx="3" fill="#A9DFF8" stroke="#222"/>
+<text x="300" y="829.0" text-anchor="middle">Redirige al cliente a</text>
+<text x="300" y="844.0" text-anchor="middle">la pantalla de pago</text>
+<rect x="20.0" y="886.0" width="150" height="52" rx="3" fill="#A9DFF8" stroke="#222"/>
+<text x="95" y="916.5" text-anchor="middle">Paga el pedido</text>
+<polygon points="505,956.0 585.0,992 505,1028.0 425.0,992" fill="#F5B35C" stroke="#222"/>
+<text x="505" y="989.0" text-anchor="middle">¿Pago</text>
+<text x="505" y="1004.0" text-anchor="middle">aprobado?</text>
+<rect x="225.0" y="966.0" width="150" height="52" rx="3" fill="#A9DFF8" stroke="#222"/>
+<text x="300" y="989.0" text-anchor="middle">Informa el rechazo y</text>
+<text x="300" y="1004.0" text-anchor="middle">permite reintentar</text>
+<rect x="430.0" y="1046.0" width="150" height="52" rx="3" fill="#A9DFF8" stroke="#222"/>
+<text x="505" y="1069.0" text-anchor="middle">Notifica el pago a la</text>
+<text x="505" y="1084.0" text-anchor="middle">tienda</text>
+<rect x="225.0" y="1126.0" width="150" height="52" rx="3" fill="#A9DFF8" stroke="#222"/>
+<text x="300" y="1141.5" text-anchor="middle">Marca el pedido como</text>
+<text x="300" y="1156.5" text-anchor="middle">pagado y envía el</text>
+<text x="300" y="1171.5" text-anchor="middle">correo</text>
+<rect x="755.0" y="1206.0" width="150" height="52" rx="3" fill="#A9DFF8" stroke="#222"/>
+<text x="830" y="1236.5" text-anchor="middle">Prepara el pedido</text>
+<polygon points="830,1276.0 910.0,1312 830,1348.0 750.0,1312" fill="#F5B35C" stroke="#222"/>
+<text x="830" y="1309.0" text-anchor="middle">¿Tipo de</text>
+<text x="830" y="1324.0" text-anchor="middle">entrega?</text>
+<rect x="615.0" y="1366.0" width="150" height="52" rx="3" fill="#A9DFF8" stroke="#222"/>
+<text x="690" y="1389.0" text-anchor="middle">Avisa que el pedido</text>
+<text x="690" y="1404.0" text-anchor="middle">está listo</text>
+<rect x="895.0" y="1366.0" width="150" height="52" rx="3" fill="#A9DFF8" stroke="#222"/>
+<text x="970" y="1389.0" text-anchor="middle">Entrega el pedido al</text>
+<text x="970" y="1404.0" text-anchor="middle">transportista</text>
+<rect x="20.0" y="1446.0" width="150" height="52" rx="3" fill="#A9DFF8" stroke="#222"/>
+<text x="95" y="1469.0" text-anchor="middle">Recoge el pedido en</text>
+<text x="95" y="1484.0" text-anchor="middle">el local</text>
+<rect x="1080.0" y="1446.0" width="150" height="52" rx="3" fill="#A9DFF8" stroke="#222"/>
+<text x="1155" y="1469.0" text-anchor="middle">Entrega el pedido al</text>
+<text x="1155" y="1484.0" text-anchor="middle">cliente</text>
+<rect x="225.0" y="1526.0" width="150" height="52" rx="3" fill="#A9DFF8" stroke="#222"/>
+<text x="300" y="1549.0" text-anchor="middle">Marca el pedido como</text>
+<text x="300" y="1564.0" text-anchor="middle">entregado</text>
+<ellipse cx="95" cy="1632" rx="65.0" ry="22.0" fill="#F0907F" stroke="#222"/>
+<text x="95" y="1636.5" text-anchor="middle">Pedido entregado</text>
+</svg>

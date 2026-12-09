@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 780" width="1500" height="780" font-family="Arial, Helvetica, sans-serif">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#b03a3a"/></marker></defs>
+<rect width="1500" height="780" fill="#ffffff"/>
+<rect x="330" y="60" width="840" height="670" rx="8" fill="#fff" stroke="#666" stroke-width="1.4"/><text x="750.0" y="86" font-size="15" font-weight="bold" fill="#222" text-anchor="middle">Tienda en línea de Toolbox</text>
+<path d="M185,465 Q430,465 582,432" fill="none" stroke="#b03a3a" stroke-width="1.5" marker-end="url(#ar)"/>
+<path d="M582,358 Q430,325 185,325" fill="none" stroke="#b03a3a" stroke-width="1.5" marker-end="url(#ar)"/>
+<path d="M1310,174 Q1049,221 860,331" fill="none" stroke="#b03a3a" stroke-width="1.5" marker-end="url(#ar)"/>
+<path d="M924,364 Q1091,334 1335,192" fill="none" stroke="#b03a3a" stroke-width="1.5" marker-end="url(#ar)"/>
+<path d="M930,420 Q1070,440 1310,406" fill="none" stroke="#b03a3a" stroke-width="1.5" marker-end="url(#ar)"/>
+<path d="M1310,384 Q1070,350 930,370" fill="none" stroke="#b03a3a" stroke-width="1.5" marker-end="url(#ar)"/>
+<line x1="892" y1="447" x2="1310" y2="601" stroke="#b03a3a" stroke-width="1.5" marker-end="url(#ar)"/>
+<ellipse cx="750" cy="395" rx="190" ry="78" fill="#ececec" stroke="#555" stroke-width="1.4"/>
+<text x="750" y="400" font-size="14" fill="#222" text-anchor="middle">0 Tienda en línea de Toolbox</text>
+<rect x="35.0" y="230.0" width="150" height="330" rx="6" fill="#ececec" stroke="#555" stroke-width="1.4"/>
+<text x="110" y="260.0" font-size="14" fill="#222" text-anchor="middle">Cliente</text>
+<text x="110" y="276.0" font-size="14" fill="#222" text-anchor="middle">(visitante o</text>
+<text x="110" y="292.0" font-size="14" fill="#222" text-anchor="middle">registrado)</text>
+<rect x="1310.0" y="128.0" width="160" height="64" rx="6" fill="#ececec" stroke="#555" stroke-width="1.4"/>
+<text x="1390" y="165" font-size="14" fill="#222" text-anchor="middle">Equipo Toolbox</text>
+<rect x="1310.0" y="363.0" width="160" height="64" rx="6" fill="#ececec" stroke="#555" stroke-width="1.4"/>
+<text x="1390" y="400" font-size="14" fill="#222" text-anchor="middle">Nagi Payments</text>
+<rect x="1310.0" y="598.0" width="160" height="64" rx="6" fill="#ececec" stroke="#555" stroke-width="1.4"/>
+<text x="1390" y="627" font-size="14" fill="#222" text-anchor="middle">Servicio de</text>
+<text x="1390" y="643" font-size="14" fill="#222" text-anchor="middle">correo</text>
+<text font-size="13" fill="#333" text-anchor="middle" stroke="#fff" stroke-width="4" paint-order="stroke"><tspan x="407" y="442">Búsquedas, carro, datos</tspan><tspan x="407" y="457">del comprador, reclamos</tspan><tspan x="407" y="472">y cuenta</tspan></text>
+<text font-size="13" fill="#333" text-anchor="middle" stroke="#fff" stroke-width="4" paint-order="stroke"><tspan x="407" y="318">Catálogo, resumen del</tspan><tspan x="407" y="333">pedido, estado del pago</tspan><tspan x="407" y="348">y constancias</tspan></text>
+<text font-size="13" fill="#333" text-anchor="middle" stroke="#fff" stroke-width="4" paint-order="stroke"><tspan x="1067" y="222">Catálogo, precios,</tspan><tspan x="1067" y="237">stock, estados y</tspan><tspan x="1067" y="252">novedades</tspan></text>
+<text font-size="13" fill="#333" text-anchor="middle" stroke="#fff" stroke-width="4" paint-order="stroke"><tspan x="1110" y="298">Reportes, pedidos,</tspan><tspan x="1110" y="313">reclamos y cotizaciones</tspan></text>
+<text font-size="13" fill="#333" text-anchor="middle" stroke="#fff" stroke-width="4" paint-order="stroke"><tspan x="1095" y="419">Solicitud de cobro y</tspan><tspan x="1095" y="434">de sesión de pago</tspan></text>
+<text font-size="13" fill="#333" text-anchor="middle" stroke="#fff" stroke-width="4" paint-order="stroke"><tspan x="1095" y="363">Notificación de pago</tspan></text>
+<text font-size="13" fill="#333" text-anchor="middle" stroke="#fff" stroke-width="4" paint-order="stroke"><tspan x="1101" y="509">Correos de confirmación,</tspan><tspan x="1101" y="524">recojo, constancias y</tspan><tspan x="1101" y="539">novedades</tspan></text>
+<line x1="730.0" y1="666" x2="744" y2="473" stroke="#333" stroke-width="1.2"/><path d="M560,610 H886 L900,624 V666 H560 Z" fill="#ffffcc" stroke="#999" stroke-width="1.2"/><path d="M886,610 V624 H900" fill="#f0e9a0" stroke="#999" stroke-width="1"/><text x="570" y="634" font-size="13.5" fill="#222"><tspan x="570" dy="0">WhatsApp no recibe datos de la tienda: el</tspan><tspan x="570" dy="18">sistema solo arma el enlace del chat.</tspan></text>
+</svg>

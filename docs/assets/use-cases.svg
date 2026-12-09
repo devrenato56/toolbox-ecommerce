@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1660" width="1500" height="1660" font-family="Arial, Helvetica, sans-serif">
+<defs><marker id="open" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#52606d" stroke-width="1.4"/></marker><marker id="tri" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M1 1 L11 6 L1 11 Z" fill="#fff" stroke="#243b53" stroke-width="1.3"/></marker></defs>
+<rect width="1500" height="1660" fill="#ffffff"/>
+<rect x="250" y="56" width="990" height="1564" rx="10" fill="#f8fafc" stroke="#486581" stroke-width="1.6"/>
+<text x="745" y="82" font-size="17" font-weight="bold" fill="#102a43" text-anchor="middle">Tienda en línea de Toolbox</text>
+<line x1="280" y1="1056" x2="1210" y2="1056" stroke="#bcccdc" stroke-dasharray="6 5"/>
+<text x="284" y="1078" font-size="12" fill="#829ab1" font-weight="bold">PANEL DE ADMINISTRACIÓN</text>
+<line x1="124" y1="322" x2="278" y2="100" stroke="#52606d" stroke-width="1.2"/>
+<line x1="124" y1="322" x2="278" y2="154" stroke="#52606d" stroke-width="1.2"/>
+<line x1="124" y1="322" x2="278" y2="208" stroke="#52606d" stroke-width="1.2"/>
+<line x1="124" y1="322" x2="278" y2="262" stroke="#52606d" stroke-width="1.2"/>
+<line x1="124" y1="322" x2="278" y2="316" stroke="#52606d" stroke-width="1.2"/>
+<line x1="124" y1="322" x2="278" y2="370" stroke="#52606d" stroke-width="1.2"/>
+<line x1="124" y1="322" x2="278" y2="424" stroke="#52606d" stroke-width="1.2"/>
+<line x1="124" y1="322" x2="278" y2="710" stroke="#52606d" stroke-width="1.2"/>
+<line x1="124" y1="322" x2="278" y2="764" stroke="#52606d" stroke-width="1.2"/>
+<line x1="124" y1="322" x2="278" y2="818" stroke="#52606d" stroke-width="1.2"/>
+<line x1="124" y1="322" x2="278" y2="872" stroke="#52606d" stroke-width="1.2"/>
+<line x1="124" y1="322" x2="278" y2="926" stroke="#52606d" stroke-width="1.2"/>
+<line x1="124" y1="322" x2="278" y2="980" stroke="#52606d" stroke-width="1.2"/>
+<line x1="124" y1="692" x2="278" y2="478" stroke="#52606d" stroke-width="1.2"/>
+<line x1="124" y1="692" x2="278" y2="602" stroke="#52606d" stroke-width="1.2"/>
+<line x1="124" y1="692" x2="278" y2="656" stroke="#52606d" stroke-width="1.2"/>
+<line x1="124" y1="1332" x2="278" y2="1116" stroke="#52606d" stroke-width="1.2"/>
+<line x1="124" y1="1332" x2="278" y2="1170" stroke="#52606d" stroke-width="1.2"/>
+<line x1="124" y1="1332" x2="278" y2="1224" stroke="#52606d" stroke-width="1.2"/>
+<line x1="124" y1="1332" x2="278" y2="1278" stroke="#52606d" stroke-width="1.2"/>
+<line x1="124" y1="1332" x2="278" y2="1332" stroke="#52606d" stroke-width="1.2"/>
+<line x1="124" y1="1332" x2="278" y2="1386" stroke="#52606d" stroke-width="1.2"/>
+<line x1="124" y1="1332" x2="278" y2="1440" stroke="#52606d" stroke-width="1.2"/>
+<line x1="124" y1="1332" x2="278" y2="1494" stroke="#52606d" stroke-width="1.2"/>
+<line x1="124" y1="1332" x2="278" y2="1548" stroke="#52606d" stroke-width="1.2"/>
+<line x1="1310" y1="470" x2="1045" y2="262" stroke="#52606d" stroke-width="1.2"/>
+<line x1="1310" y1="470" x2="1045" y2="370" stroke="#52606d" stroke-width="1.2"/>
+<line x1="1310" y1="470" x2="1045" y2="478" stroke="#52606d" stroke-width="1.2"/>
+<line x1="1310" y1="470" x2="1045" y2="600" stroke="#52606d" stroke-width="1.2"/>
+<line x1="1310" y1="1250" x2="1125" y2="782" stroke="#52606d" stroke-width="1.2"/>
+<line x1="1310" y1="1250" x2="1055" y2="1440" stroke="#52606d" stroke-width="1.2"/>
+<line x1="1310" y1="1250" x2="622" y2="1548" stroke="#52606d" stroke-width="1.2"/>
+<line x1="1310" y1="1000" x2="622" y2="980" stroke="#52606d" stroke-width="1.2"/>
+<line x1="110" y1="652" x2="110" y2="396" stroke="#243b53" stroke-width="1.4" marker-end="url(#tri)"/>
+<line x1="622" y1="370" x2="765" y2="370" stroke="#52606d" stroke-width="1.2" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<line x1="905" y1="348" x2="905" y2="284" stroke="#52606d" stroke-width="1.2" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<line x1="905" y1="456" x2="905" y2="392" stroke="#52606d" stroke-width="1.2" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<line x1="891" y1="622" x2="849" y2="688" stroke="#52606d" stroke-width="1.2" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<line x1="913" y1="622" x2="967" y2="760" stroke="#52606d" stroke-width="1.2" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<line x1="450" y1="526" x2="450" y2="500" stroke="#52606d" stroke-width="1.2" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<line x1="755" y1="1440" x2="622" y2="1440" stroke="#52606d" stroke-width="1.2" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<ellipse cx="450" cy="100" rx="172" ry="22" fill="#ffffff" stroke="#486581" stroke-width="1.4"/>
+<text x="450" font-size="12.5" fill="#1f2933" text-anchor="middle"><tspan x="450" y="104">Navegar por categorías y marcas</tspan></text>
+<ellipse cx="450" cy="154" rx="172" ry="22" fill="#ffffff" stroke="#486581" stroke-width="1.4"/>
+<text x="450" font-size="11.5" fill="#1f2933" text-anchor="middle"><tspan x="450" y="152">Buscar, filtrar y ordenar</tspan><tspan x="450" y="166">productos</tspan></text>
+<ellipse cx="450" cy="208" rx="172" ry="22" fill="#ffffff" stroke="#486581" stroke-width="1.4"/>
+<text x="450" font-size="12.5" fill="#1f2933" text-anchor="middle"><tspan x="450" y="212">Ver la ficha del producto</tspan></text>
+<ellipse cx="450" cy="262" rx="172" ry="22" fill="#ffffff" stroke="#486581" stroke-width="1.4"/>
+<text x="450" font-size="12.5" fill="#1f2933" text-anchor="middle"><tspan x="450" y="266">Ver la página de inicio</tspan></text>
+<ellipse cx="450" cy="316" rx="172" ry="22" fill="#ffffff" stroke="#486581" stroke-width="1.4"/>
+<text x="450" font-size="12.5" fill="#1f2933" text-anchor="middle"><tspan x="450" y="320">Gestionar el carro</tspan></text>
+<ellipse cx="450" cy="370" rx="172" ry="22" fill="#ffffff" stroke="#486581" stroke-width="1.4"/>
+<text x="450" font-size="12.5" fill="#1f2933" text-anchor="middle"><tspan x="450" y="374">Realizar la compra</tspan></text>
+<ellipse cx="450" cy="424" rx="172" ry="22" fill="#ffffff" stroke="#486581" stroke-width="1.4"/>
+<text x="450" font-size="12.5" fill="#1f2933" text-anchor="middle"><tspan x="450" y="428">Registrar una cuenta</tspan></text>
+<ellipse cx="450" cy="478" rx="172" ry="22" fill="#ffffff" stroke="#486581" stroke-width="1.4"/>
+<text x="450" font-size="12.5" fill="#1f2933" text-anchor="middle"><tspan x="450" y="482">Iniciar sesión</tspan></text>
+<ellipse cx="450" cy="548" rx="172" ry="22" fill="#ffffff" stroke="#486581" stroke-width="1.4"/>
+<text x="450" font-size="12.5" fill="#1f2933" text-anchor="middle"><tspan x="450" y="552">Recuperar la contraseña</tspan></text>
+<ellipse cx="450" cy="602" rx="172" ry="22" fill="#ffffff" stroke="#486581" stroke-width="1.4"/>
+<text x="450" font-size="12.5" fill="#1f2933" text-anchor="middle"><tspan x="450" y="606">Consultar mis pedidos</tspan></text>
+<ellipse cx="450" cy="656" rx="172" ry="22" fill="#ffffff" stroke="#486581" stroke-width="1.4"/>
+<text x="450" font-size="12.5" fill="#1f2933" text-anchor="middle"><tspan x="450" y="660">Guardar direcciones de entrega</tspan></text>
+<ellipse cx="450" cy="710" rx="172" ry="22" fill="#ffffff" stroke="#486581" stroke-width="1.4"/>
+<text x="450" font-size="12.5" fill="#1f2933" text-anchor="middle"><tspan x="450" y="714">Registrar un reclamo o queja</tspan></text>
+<ellipse cx="450" cy="764" rx="172" ry="22" fill="#ffffff" stroke="#486581" stroke-width="1.4"/>
+<text x="450" font-size="11.5" fill="#1f2933" text-anchor="middle"><tspan x="450" y="762">Consultar páginas informativas y</tspan><tspan x="450" y="776">políticas</tspan></text>
+<ellipse cx="450" cy="818" rx="172" ry="22" fill="#ffffff" stroke="#486581" stroke-width="1.4"/>
+<text x="450" font-size="12.5" fill="#1f2933" text-anchor="middle"><tspan x="450" y="822">Decidir sobre las cookies</tspan></text>
+<ellipse cx="450" cy="872" rx="172" ry="22" fill="#ffffff" stroke="#486581" stroke-width="1.4"/>
+<text x="450" font-size="12.5" fill="#1f2933" text-anchor="middle"><tspan x="450" y="876">Darse de baja de las novedades</tspan></text>
+<ellipse cx="450" cy="926" rx="172" ry="22" fill="#ffffff" stroke="#486581" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="450" font-size="11.5" fill="#1f2933" text-anchor="middle"><tspan x="450" y="924">Solicitar una cotización</tspan><tspan x="450" y="938">(pendiente)</tspan></text>
+<ellipse cx="450" cy="980" rx="172" ry="22" fill="#ffffff" stroke="#486581" stroke-width="1.4"/>
+<text x="450" font-size="12.5" fill="#1f2933" text-anchor="middle"><tspan x="450" y="984">Consultar por WhatsApp</tspan></text>
+<ellipse cx="905" cy="262" rx="140" ry="22" fill="#ffffff" stroke="#486581" stroke-width="1.4"/>
+<text x="905" font-size="12.5" fill="#1f2933" text-anchor="middle"><tspan x="905" y="266">Solicitar el cobro</tspan></text>
+<ellipse cx="905" cy="370" rx="140" ry="22" fill="#ffffff" stroke="#486581" stroke-width="1.4"/>
+<text x="905" font-size="12.5" fill="#1f2933" text-anchor="middle"><tspan x="905" y="374">Pagar el pedido</tspan></text>
+<ellipse cx="905" cy="478" rx="140" ry="22" fill="#ffffff" stroke="#486581" stroke-width="1.4"/>
+<text x="905" font-size="12.5" fill="#1f2933" text-anchor="middle"><tspan x="905" y="482">Reintentar el pago</tspan></text>
+<ellipse cx="905" cy="600" rx="140" ry="22" fill="#ffffff" stroke="#486581" stroke-width="1.4"/>
+<text x="905" font-size="12.5" fill="#1f2933" text-anchor="middle"><tspan x="905" y="604">Confirmar el pago</tspan></text>
+<ellipse cx="835" cy="710" rx="140" ry="22" fill="#ffffff" stroke="#486581" stroke-width="1.4"/>
+<text x="835" font-size="12.5" fill="#1f2933" text-anchor="middle"><tspan x="835" y="714">Descontar el stock</tspan></text>
+<ellipse cx="975" cy="782" rx="150" ry="22" fill="#ffffff" stroke="#486581" stroke-width="1.4"/>
+<text x="975" font-size="11.5" fill="#1f2933" text-anchor="middle"><tspan x="975" y="780">Enviar correo de</tspan><tspan x="975" y="794">confirmación</tspan></text>
+<ellipse cx="450" cy="1116" rx="172" ry="22" fill="#ffffff" stroke="#486581" stroke-width="1.4"/>
+<text x="450" font-size="12.5" fill="#1f2933" text-anchor="middle"><tspan x="450" y="1120">Acceder al panel</tspan></text>
+<ellipse cx="450" cy="1170" rx="172" ry="22" fill="#ffffff" stroke="#486581" stroke-width="1.4"/>
+<text x="450" font-size="12.5" fill="#1f2933" text-anchor="middle"><tspan x="450" y="1174">Administrar categorías y productos</tspan></text>
+<ellipse cx="450" cy="1224" rx="172" ry="22" fill="#ffffff" stroke="#486581" stroke-width="1.4"/>
+<text x="450" font-size="12.5" fill="#1f2933" text-anchor="middle"><tspan x="450" y="1228">Definir precios y promociones</tspan></text>
+<ellipse cx="450" cy="1278" rx="172" ry="22" fill="#ffffff" stroke="#486581" stroke-width="1.4"/>
+<text x="450" font-size="12.5" fill="#1f2933" text-anchor="middle"><tspan x="450" y="1282">Actualizar el stock</tspan></text>
+<ellipse cx="450" cy="1332" rx="172" ry="22" fill="#ffffff" stroke="#486581" stroke-width="1.4"/>
+<text x="450" font-size="12.5" fill="#1f2933" text-anchor="middle"><tspan x="450" y="1336">Importar productos desde Excel</tspan></text>
+<ellipse cx="450" cy="1386" rx="172" ry="22" fill="#ffffff" stroke="#486581" stroke-width="1.4"/>
+<text x="450" font-size="12.5" fill="#1f2933" text-anchor="middle"><tspan x="450" y="1390">Administrar banners y destacados</tspan></text>
+<ellipse cx="450" cy="1440" rx="172" ry="22" fill="#ffffff" stroke="#486581" stroke-width="1.4"/>
+<text x="450" font-size="12.5" fill="#1f2933" text-anchor="middle"><tspan x="450" y="1444">Gestionar pedidos</tspan></text>
+<ellipse cx="450" cy="1494" rx="172" ry="22" fill="#ffffff" stroke="#486581" stroke-width="1.4"/>
+<text x="450" font-size="11.5" fill="#1f2933" text-anchor="middle"><tspan x="450" y="1492">Consultar solicitudes, reclamos y</tspan><tspan x="450" y="1506">suscriptores</tspan></text>
+<ellipse cx="450" cy="1548" rx="172" ry="22" fill="#ffffff" stroke="#486581" stroke-width="1.4"/>
+<text x="450" font-size="12.5" fill="#1f2933" text-anchor="middle"><tspan x="450" y="1552">Enviar novedades por correo</tspan></text>
+<ellipse cx="905" cy="1440" rx="150" ry="22" fill="#ffffff" stroke="#486581" stroke-width="1.4"/>
+<text x="905" font-size="11.5" fill="#1f2933" text-anchor="middle"><tspan x="905" y="1438">Avisar que el recojo está</tspan><tspan x="905" y="1452">listo</tspan></text>
+<text x="694" y="364" font-size="11" font-style="italic" fill="#334e68" text-anchor="middle">«include»</text>
+<text x="919" y="320" font-size="11" font-style="italic" fill="#334e68" text-anchor="start">«include»</text>
+<text x="919" y="428" font-size="11" font-style="italic" fill="#334e68" text-anchor="start">«extend»</text>
+<text x="884" y="659" font-size="11" font-style="italic" fill="#334e68" text-anchor="start">«include»</text>
+<text x="954" y="695" font-size="11" font-style="italic" fill="#334e68" text-anchor="start">«include»</text>
+<text x="464" y="517" font-size="11" font-style="italic" fill="#334e68" text-anchor="start">«extend»</text>
+<text x="688" y="1434" font-size="11" font-style="italic" fill="#334e68" text-anchor="middle">«extend»</text>
+<circle cx="110" cy="296" r="12" fill="#fff" stroke="#243b53" stroke-width="1.6"/>
+<line x1="110" y1="308" x2="110" y2="344" stroke="#243b53" stroke-width="1.6"/>
+<line x1="92" y1="320" x2="128" y2="320" stroke="#243b53" stroke-width="1.6"/>
+<line x1="110" y1="344" x2="96" y2="370" stroke="#243b53" stroke-width="1.6"/>
+<line x1="110" y1="344" x2="124" y2="370" stroke="#243b53" stroke-width="1.6"/>
+<text x="110" y="390" font-size="13" font-weight="bold" fill="#102a43" text-anchor="middle" stroke="#ffffff" stroke-width="5" paint-order="stroke">Visitante</text>
+<circle cx="110" cy="666" r="12" fill="#fff" stroke="#243b53" stroke-width="1.6"/>
+<line x1="110" y1="678" x2="110" y2="714" stroke="#243b53" stroke-width="1.6"/>
+<line x1="92" y1="690" x2="128" y2="690" stroke="#243b53" stroke-width="1.6"/>
+<line x1="110" y1="714" x2="96" y2="740" stroke="#243b53" stroke-width="1.6"/>
+<line x1="110" y1="714" x2="124" y2="740" stroke="#243b53" stroke-width="1.6"/>
+<text x="110" y="760" font-size="13" font-weight="bold" fill="#102a43" text-anchor="middle" stroke="#ffffff" stroke-width="5" paint-order="stroke">Cliente registrado</text>
+<circle cx="110" cy="1306" r="12" fill="#fff" stroke="#243b53" stroke-width="1.6"/>
+<line x1="110" y1="1318" x2="110" y2="1354" stroke="#243b53" stroke-width="1.6"/>
+<line x1="92" y1="1330" x2="128" y2="1330" stroke="#243b53" stroke-width="1.6"/>
+<line x1="110" y1="1354" x2="96" y2="1380" stroke="#243b53" stroke-width="1.6"/>
+<line x1="110" y1="1354" x2="124" y2="1380" stroke="#243b53" stroke-width="1.6"/>
+<text x="110" y="1400" font-size="13" font-weight="bold" fill="#102a43" text-anchor="middle" stroke="#ffffff" stroke-width="5" paint-order="stroke">Equipo Toolbox</text>
+<rect x="1310.0" y="444" width="120" height="52" rx="4" fill="#fff" stroke="#243b53" stroke-width="1.6"/>
+<text x="1370" y="462" font-size="11" font-style="italic" fill="#486581" text-anchor="middle">«sistema»</text>
+<text x="1370" y="478" font-size="12.5" font-weight="bold" fill="#102a43" text-anchor="middle">Nagi Payments</text>
+<rect x="1310.0" y="1224" width="120" height="52" rx="4" fill="#fff" stroke="#243b53" stroke-width="1.6"/>
+<text x="1370" y="1242" font-size="11" font-style="italic" fill="#486581" text-anchor="middle">«sistema»</text>
+<text x="1370" y="1258" font-size="12.5" font-weight="bold" fill="#102a43" text-anchor="middle">Servicio de</text>
+<text x="1370" y="1272" font-size="12.5" font-weight="bold" fill="#102a43" text-anchor="middle">correo</text>
+<rect x="1310.0" y="974" width="120" height="52" rx="4" fill="#fff" stroke="#243b53" stroke-width="1.6"/>
+<text x="1370" y="992" font-size="11" font-style="italic" fill="#486581" text-anchor="middle">«sistema»</text>
+<text x="1370" y="1008" font-size="12.5" font-weight="bold" fill="#102a43" text-anchor="middle">WhatsApp</text>
+</svg>
